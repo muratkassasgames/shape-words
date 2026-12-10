@@ -53,7 +53,7 @@ workflows:
     instance_type: linux_x2
     environment:
       android_signing:
-        - murat_upload
+        - patipals_keystore
       node: 22
       java: 21
     scripts:
